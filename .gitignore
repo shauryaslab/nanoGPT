@@ -8,3 +8,6 @@ __pycache__/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# wget re-download duplicates (input.txt.1, input.txt.2, ...)
+input.txt.[0-9]*
