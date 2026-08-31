@@ -11,3 +11,12 @@ __pycache__/
 
 # wget re-download duplicates (input.txt.1, input.txt.2, ...)
 input.txt.[0-9]*
+
+# notebook backup from env setup
+gpt.ipynb.bak
+
+# tooling session telemetry
+.claude-flow/
+
+# venv symlink to shared env
+.venv

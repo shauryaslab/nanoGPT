@@ -1,0 +1,6 @@
+# nanoGPT — char-level transformer (Karpathy walkthrough)
+# Shared env: ~/.venvs/main  (project .venv is a symlink to it)
+torch>=2.13
+numpy>=2.0
+jupyterlab>=4.6
+ipykernel>=7.0
